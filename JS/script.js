@@ -2,15 +2,15 @@ let perguntas = [
     {pergunta: "Qual é o nome deste país?",
     resp1: "Brasil", resp2: "Alemanha", resp3: "China", resp4: "Russia",
     correta: 1,
-    imgNew: "/src/quiz_1.png"},
+    imgNew: "src/quiz_1.png"},
     {pergunta: "Qual é o nome deste país?",
     resp1: "Argentina", resp2: "Japão", resp3: "Togo", resp4: "Benin",
     correta: 1,
-    imgNew: "/src/quiz_2.png"},
+    imgNew: "src/quiz_2.png"},
     {pergunta: "Qual é o nome deste país?",
     resp1: "Irlanda", resp2: "Inglaterra", resp3: "Coreia do Sul", resp4: "Taiwan",
     correta: 3,
-    imgNew: "/src/quiz_3.png"},
+    imgNew: "src/quiz_3.png"},
 ]
 
 let titulo = document.querySelector(".container-jogo .containerjogo .perguntatxt")
